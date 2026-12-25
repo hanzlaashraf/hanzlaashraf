@@ -1,7 +1,7 @@
 # Hanzla Ashraf
 
 **PhD applicant · Trustworthy AI for Software Engineering and Security**
-M.Eng. Software Engineering, Northwestern Polytechnical University, China (CSC Scholar) · Lahore, Pakistan
+M.Eng. Software Engineering, Northwestern Polytechnical University, China· Lahore, Pakistan
 📧 hanzla.bth@gmail.com
 
 I work at the intersection of **large language models, graph-based code representation and explainable AI**.
