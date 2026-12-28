@@ -1,7 +1,7 @@
 # Hanzla Ashraf
 
 **PhD applicant · Trustworthy AI for Software Engineering and Security**
-M.Eng. Software Engineering, Northwestern Polytechnical University, China· Lahore, Pakistan
+M.Eng. Software Engineering, Northwestern Polytechnical University, China · Lahore, Pakistan
 📧 hanzla.bth@gmail.com
 
 I work at the intersection of **large language models, graph-based code representation and explainable AI**.
@@ -12,11 +12,11 @@ I am looking for a PhD position in AI for software engineering, software securit
 
 ## 🔬 Research
 
-### LLM-Augmented Hybrid Transformer–GNN Framework for Vulnerability Detection (Master's thesis, 2026)
-Hybrid detector that fuses CodeBERT embeddings with GNN representations of program structure (abstract syntax trees) through learned gated fusion, plus a prototype LLM pipeline that turns detector outputs and SHAP/LIME summaries into security reports.
+### Research on an intelligent software vulnerability detection framework based on interpretability (Master's thesis, 2026)
+Hybrid detector that fuses CodeBERT embeddings with GNN representations of program structure (abstract syntax trees) through learned gated fusion, plus a prototype LLM pipeline that writes security reports.
 
-- Big-Vul benchmark (188,636 C/C++ functions): **AUC 0.91, average precision 0.52**; structure adds +12% AP over CodeBERT alone
-- Explanation case study on 15 code samples modelled on 2023–2025 CVE patterns (11 CWE types)
+- Big-Vul benchmark (188,636 C/C++ functions): mean **AUC 0.903** over three training runs, against 0.895 with CodeBERT features alone (small gain; no clear difference in F1)
+- Small case study of LLM reports on 15 illustrative code samples modelled on 2023–2025 CVE patterns (11 CWE types)
 - Supervisor: Dr. Zheng Wei, NPU · Paper in preparation
 
 📄 Paper: manuscript in preparation · 🔎 Overview: [vulnerability-detection-overview](https://github.com/hanzlaashraf/vulnerability-detection-overview) · 💻 Code: available to supervisors and selection committees on request; public release after publication
